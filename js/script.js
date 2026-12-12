@@ -1,25 +1,73 @@
 /**
- * CASA PATA — Interações, Filtros, Modais e Validação
+ * CASA PATA — Interações Orgânicas, Filtros, Modais e Validação
  * Desenvolvido por ACM Intelligence (Vanilla JS)
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // Inicializa ícones Lucide
   if (window.lucide) {
     window.lucide.createIcons();
   }
 
   /* =========================================================
-     1. MENU MOBILE & SCROLL DO HEADER
+     1. INDICADOR DE HORÁRIO DE FUNCIONAMENTO AO VIVO
+     ========================================================= */
+  const liveStatus = document.getElementById('live-status');
+  if (liveStatus) {
+    const now = new Date();
+    const day = now.getDay(); // 0 = Dom, 6 = Sáb
+    const hour = now.getHours();
+    const textEl = liveStatus.querySelector('.status-pill__text');
+
+    const isWeekdayOpen = day >= 1 && day <= 5 && hour >= 8 && hour < 19;
+    const isSaturdayOpen = day === 6 && hour >= 8 && hour < 17;
+
+    if (isWeekdayOpen) {
+      textEl.textContent = 'Aberto agora • Atendimento até 19h';
+    } else if (isSaturdayOpen) {
+      textEl.textContent = 'Aberto agora • Sábado até 17h';
+    } else {
+      liveStatus.classList.add('is-closed');
+      textEl.textContent =
+        day === 0 ? 'Fechado hoje • Abrimos segunda às 08h' : 'Fechado agora • Abrimos às 08h';
+    }
+  }
+
+  /* =========================================================
+     2. MENU MOBILE, HEADER, SCROLLSPY & VOLTAR AO TOPO
      ========================================================= */
   const header = document.getElementById('header');
   const menuToggle = document.getElementById('menu-toggle');
   const navMenu = document.getElementById('nav-menu');
-  const navLinks = document.querySelectorAll('.nav__link, .nav__cta');
+  const navLinks = document.querySelectorAll('.nav__link');
+  const backToTopBtn = document.getElementById('back-to-top');
+  const sections = document.querySelectorAll('main section[id]');
 
   window.addEventListener('scroll', () => {
-    header.classList.toggle('is-scrolled', window.scrollY > 20);
+    const scrollY = window.scrollY;
+    header.classList.toggle('is-scrolled', scrollY > 20);
+
+    if (backToTopBtn) {
+      backToTopBtn.classList.toggle('is-visible', scrollY > 520);
+    }
+
+    // ScrollSpy: destaca o link da seção atual
+    let currentSection = 'inicio';
+    sections.forEach((sec) => {
+      if (scrollY >= sec.offsetTop - 140) {
+        currentSection = sec.getAttribute('id');
+      }
+    });
+
+    navLinks.forEach((link) => {
+      link.classList.toggle('active', link.getAttribute('href') === `#${currentSection}`);
+    });
   });
+
+  if (backToTopBtn) {
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
 
   if (menuToggle && navMenu) {
     menuToggle.addEventListener('click', () => {
@@ -31,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (window.lucide) window.lucide.createIcons();
     });
 
-    navLinks.forEach((link) => {
+    document.querySelectorAll('.nav__link, .nav__cta').forEach((link) => {
       link.addEventListener('click', () => {
         navMenu.classList.remove('is-open');
         menuToggle.setAttribute('aria-expanded', 'false');
@@ -42,8 +90,15 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* =========================================================
-     2. ANIMAÇÃO DE ENTRADA (INTERSECTION OBSERVER)
+     3. ANIMAÇÃO DE ENTRADA EM CASCATA (STAGGER)
      ========================================================= */
+  const gridsToStagger = ['.highlights', '.services-grid', '.testimonials-grid'];
+  gridsToStagger.forEach((selector) => {
+    document.querySelectorAll(`${selector} .reveal`).forEach((el, index) => {
+      el.style.transitionDelay = `${(index % 4) * 70}ms`;
+    });
+  });
+
   const revealElements = document.querySelectorAll('.reveal');
   const revealObserver = new IntersectionObserver(
     (entries, observer) => {
@@ -54,13 +109,50 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
     },
-    { threshold: 0.12 }
+    { threshold: 0.1 }
   );
 
   revealElements.forEach((el) => revealObserver.observe(el));
 
   /* =========================================================
-     3. FILTRO DE SERVIÇOS + ATALHO DE AGENDAMENTO
+     4. CONTADOR SUAVE NAS MÉTRICAS DO HERO
+     ========================================================= */
+  const counters = document.querySelectorAll('[data-count]');
+  const counterObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = parseFloat(el.dataset.count);
+        const decimals = parseInt(el.dataset.decimals || '0', 10);
+        const prefix = el.dataset.prefix || '';
+        const suffix = el.dataset.suffix || '';
+        const duration = 1100;
+        const startTime = performance.now();
+
+        function tick(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = target * eased;
+          const formatted =
+            decimals > 0
+              ? current.toFixed(decimals).replace('.', ',')
+              : Math.round(current).toLocaleString('pt-BR');
+          el.textContent = `${prefix}${formatted}${suffix}`;
+          if (progress < 1) requestAnimationFrame(tick);
+        }
+
+        requestAnimationFrame(tick);
+        observer.unobserve(el);
+      });
+    },
+    { threshold: 0.5 }
+  );
+
+  counters.forEach((c) => counterObserver.observe(c));
+
+  /* =========================================================
+     5. FILTRO DE SERVIÇOS + ATALHO DE AGENDAMENTO
      ========================================================= */
   const serviceFilterBtns = document.querySelectorAll('[data-service-filter]');
   const serviceCards = document.querySelectorAll('.service-card');
@@ -82,7 +174,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Botões "Agendar serviço" levam ao formulário já preenchido
   const bookButtons = document.querySelectorAll('.js-book-service');
   const serviceSelect = document.getElementById('servico');
   const contactSection = document.getElementById('contato');
@@ -100,7 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* =========================================================
-     4. CATÁLOGO DA LOJA PET (10 CATEGORIAS COMPLETAS)
+     6. CATÁLOGO DA LOJA PET (10 CATEGORIAS COMPLETAS)
      ========================================================= */
   const products = [
     {
@@ -207,7 +298,7 @@ document.addEventListener('DOMContentLoaded', () => {
     productsGrid.innerHTML = filtered
       .map(
         (item) => `
-        <article class="product-card">
+        <article class="product-card card-textured">
           <div class="product-card__img">
             <img src="${item.image}" alt="${item.name}" loading="lazy" />
             <span class="product-card__cat">${item.categoryLabel}</span>
@@ -239,7 +330,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* =========================================================
-     5. MODAL DE CONSULTA DE PRODUTO
+     7. MODAL DE CONSULTA DE PRODUTO
      ========================================================= */
   const productModal = document.getElementById('product-modal');
   const modalImg = document.getElementById('modal-img');
@@ -300,7 +391,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* =========================================================
-     6. LIGHTBOX DA GALERIA
+     8. LIGHTBOX DA GALERIA
      ========================================================= */
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
@@ -333,7 +424,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Fechar modais com tecla ESC
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       closeProductModal();
@@ -342,8 +432,23 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* =========================================================
-     7. VALIDAÇÃO DO FORMULÁRIO DE CONTATO
+     9. MÁSCARA DE TELEFONE & VALIDAÇÃO DO FORMULÁRIO
      ========================================================= */
+  const phoneInput = document.getElementById('telefone');
+  if (phoneInput) {
+    phoneInput.addEventListener('input', (e) => {
+      let digits = e.target.value.replace(/\D/g, '').slice(0, 11);
+      if (digits.length > 6) {
+        digits = digits.replace(/^(\d{2})(\d{5})(\d{0,4}).*/, '($1) $2-$3');
+      } else if (digits.length > 2) {
+        digits = digits.replace(/^(\d{2})(\d{0,5})/, '($1) $2');
+      } else if (digits.length > 0) {
+        digits = digits.replace(/^(\d*)/, '($1');
+      }
+      e.target.value = digits;
+    });
+  }
+
   const contactForm = document.getElementById('contact-form');
   const formFeedback = document.getElementById('form-feedback');
 
