@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Casa Pata — Estética pet sem estresse, clínica veterinária preventiva e boutique selecionada para cães, gatos e aves. Projeto demonstrativo desenvolvido por ACM Intelligence." />
+  <meta name="theme-color" content="#1F4E46" />
+  <title>Casa Pata | Estética, Clínica Veterinária & Boutique Pet</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER / NAVEGAÇÃO ================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="Casa Pata - Página Inicial">
+        <span class="brand__icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="12" fill="#1F4E46"/>
+            <path d="M9 19.5L20 10L31 19.5" stroke="#FAF8F5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="15.5" cy="21" r="2" fill="#D97757"/>
+            <circle cx="20" cy="18.5" r="2" fill="#D97757"/>
+            <circle cx="24.5" cy="21" r="2" fill="#D97757"/>
+            <path d="M16 26.8C16 24.7 17.8 23.2 20 23.2C22.2 23.2 24 24.7 24 26.8C24 28.1 22.8 29 21.4 29H18.6C17.2 29 16 28.1 16 26.8Z" fill="#FAF8F5"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>Casa Pata</strong>
+          <small>Estética & Clínica Pet</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav-menu" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Início</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#precos" class="nav__link">Preços</a></li>
+          <li><a href="#loja" class="nav__link">Loja Pet</a></li>
+          <li><a href="#universo" class="nav__link">Galeria</a></li>
+          <li><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+        <a href="#contato" class="btn btn--primary nav__cta">Agendar Horário</a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HOME / HERO ================= -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <span class="badge">
+            <i data-lucide="sparkles"></i>
+            Cuidado pet de padrão boutique
+          </span>
+          <h1 class="hero__title">
+            Cuidado de verdade, do focinho ao rabinho.
+          </h1>
+          <p class="hero__subtitle">
+            Na <strong>Casa Pata</strong>, unimos estética pet livre de estresse, atendimento veterinário preventivo e uma curadoria completa de nutrição e acessórios para cães, gatos e aves.
+          </p>
+          <div class="hero__actions">
+            <a href="#contato" class="btn btn--primary btn--lg">
+              <i data-lucide="calendar-check"></i>
+              Agendar Atendimento
+            </a>
+            <a href="#servicos" class="btn btn--outline btn--lg">
+              Explorar Serviços
+            </a>
+          </div>
+          <div class="hero__metrics">
+            <div class="metric">
+              <strong>+4.200</strong>
+              <span>Banhos com zero estresse</span>
+            </div>
+            <div class="metric">
+              <strong>100%</strong>
+              <span>Produtos hipoalergênicos</span>
+            </div>
+            <div class="metric">
+              <strong>4,9 ★</strong>
+              <span>Avaliação ilustrativa</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="hero__image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1200&q=85"
+              alt="Cachorro e gato relaxando juntos em ambiente acolhedor"
+              loading="eager"
+            />
+            <div class="floating-card floating-card--top">
+              <span class="floating-card__icon">
+                <i data-lucide="shield-check"></i>
+              </span>
+              <div>
+                <strong>Ambiente Monitorado</strong>
+                <small>Banho & tosa com vidro panorâmico</small>
+              </div>
+            </div>
+            <div class="floating-card floating-card--bottom">
+              <span class="floating-card__icon floating-card__icon--warm">
+                <i data-lucide="heart-handshake"></i>
+              </span>
+              <div>
+                <strong>Manejo Gentil</strong>
+                <small>Secagem silenciosa e tempo respeitado</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Destaques Rápidos -->
+      <div class="container">
+        <div class="highlights reveal">
+          <article class="highlight-item">
+            <div class="highlight-item__icon"><i data-lucide="bath"></i></div>
+            <h3>Estética & Spa</h3>
+            <p>Banhos terapêuticos, tosa na tesoura e hidratação profunda com cosméticos veganos.</p>
+          </article>
+          <article class="highlight-item">
+            <div class="highlight-item__icon"><i data-lucide="stethoscope"></i></div>
+            <h3>Clínica Preventiva</h3>
+            <p>Consultas, protocolos vacinais atualizados e acompanhamento clínico humanizado.</p>
+          </article>
+          <article class="highlight-item">
+            <div class="highlight-item__icon"><i data-lucide="shopping-bag"></i></div>
+            <h3>Boutique Selecionada</h3>
+            <p>Rações super premium, petiscos naturais, camas ergonômicas e itens para aves.</p>
+          </article>
+          <article class="highlight-item">
+            <div class="highlight-item__icon"><i data-lucide="clock"></i></div>
+            <h3>Agendamento Ágil</h3>
+            <p>Horários marcados para evitar espera, gaiolas lotadas ou ruído excessivo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE NÓS ================= -->
+    <section class="section section--alt" id="sobre">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=900&q=80"
+            alt="Cachorro feliz recebendo atenção na Casa Pata"
+            class="about__img-main"
+            loading="lazy"
+          />
+          <div class="about__badge">
+            <strong>Desde 2019</strong>
+            <span>Referência em bem-estar e manejo positivo</span>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="section-tag">Sobre a Casa Pata</span>
+          <h2 class="section-title">Um espaço criado para que o seu pet entre abanando o rabo.</h2>
+          <p class="about__text">
+            A <strong>Casa Pata</strong> nasceu da vontade de transformar a ida ao pet shop em um momento de calma e confiança. Em vez de ambientes barulhentos e apressados, desenhamos um espaço climatizado, com divisórias acústicas, equipe certificada em comportamento animal e transparência total em cada etapa do atendimento.
+          </p>
+
+          <div class="pillars">
+            <div class="pillar">
+              <h4><i data-lucide="compass"></i> Missão</h4>
+              <p>Oferecer saúde, estética e nutrição pet com técnica apurada, carinho genuíno e respeito à individualidade de cada animal.</p>
+            </div>
+            <div class="pillar">
+              <h4><i data-lucide="eye"></i> Visão</h4>
+              <p>Ser reconhecida como o padrão de excelência em cuidado integrado e experiência acolhedora para tutores exigentes.</p>
+            </div>
+            <div class="pillar">
+              <h4><i data-lucide="award"></i> Valores</h4>
+              <p>Bem-estar em primeiro lugar, transparência nos processos, higiene rigorosa e atualização clínica contínua.</p>
+            </div>
+          </div>
+
+          <ul class="checklist">
+            <li><i data-lucide="check-circle-2"></i> Água filtrada com controle térmico e secadores de baixo ruído.</li>
+            <li><i data-lucide="check-circle-2"></i> Esterilização hospitalar de lâminas, tesouras e toalhas individuais.</li>
+            <li><i data-lucide="check-circle-2"></i> Compromisso rigoroso contra qualquer forma de estresse ou contenção brusca.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVIÇOS ================= -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Nossos Serviços</span>
+          <h2 class="section-title">Estética, higiene e saúde em um só lugar</h2>
+          <p class="section-subtitle">
+            Cada procedimento é adaptado ao porte, tipo de pelagem e temperamento do seu companheiro.
+          </p>
+        </div>
+
+        <!-- Filtro de Serviços -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar serviços">
+          <button class="filter-btn active" data-service-filter="todos" role="tab" aria-selected="true">Todos os Serviços</button>
+          <button class="filter-btn" data-service-filter="estetica" role="tab" aria-selected="false">Estética & Higiene</button>
+          <button class="filter-btn" data-service-filter="clinica" role="tab" aria-selected="false">Clínica Veterinária</button>
+        </div>
+
+        <div class="services-grid" id="services-grid">
+          <!-- 1. Banho -->
+          <article class="service-card reveal" data-service-cat="estetica">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=700&q=80" alt="Banho relaxante em cachorro" loading="lazy" />
+              <span class="service-card__tag">Estética</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Banho</h3>
+              <p>Higienização completa com shampoos hipoalergênicos, água morna filtrada e secagem suave com baixo ruído.</p>
+              <button class="btn-link js-book-service" data-service="Banho">
+                Agendar serviço <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. Tosa higiênica -->
+          <article class="service-card reveal" data-service-cat="estetica">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=700&q=80" alt="Cachorro com tosa higiênica" loading="lazy" />
+              <span class="service-card__tag">Higiene</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Tosa Higiênica</h3>
+              <p>Aparagem delicada nas patas, barriga, região íntima e olhos, garantindo conforto térmico e limpeza diária.</p>
+              <button class="btn-link js-book-service" data-service="Tosa higiênica">
+                Agendar serviço <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. Tosa completa -->
+          <article class="service-card reveal" data-service-cat="estetica">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1535930891776-0c2dfb7fda1a?auto=format&fit=crop&w=700&q=80" alt="Cachorro com tosa completa na tesoura" loading="lazy" />
+              <span class="service-card__tag">Estética</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Tosa Completa</h3>
+              <p>Corte personalizado na tesoura ou máquina, respeitando o padrão da raça ou o estilo preferido do tutor.</p>
+              <button class="btn-link js-book-service" data-service="Tosa completa">
+                Agendar serviço <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 4. Hidratação de pelos -->
+          <article class="service-card reveal" data-service-cat="estetica">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=700&q=80" alt="Pelagem macia e hidratada" loading="lazy" />
+              <span class="service-card__tag">Spa</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Hidratação de Pelos</h3>
+              <p>Máscaras nutritivas de queratina, argan ou aveia para devolver brilho, maciez e proteção à pele sensível.</p>
+              <button class="btn-link js-book-service" data-service="Hidratação de pelos">
+                Agendar serviço <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. Corte de unhas -->
+          <article class="service-card reveal" data-service-cat="estetica">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=700&q=80" alt="Patas saudáveis após corte de unhas" loading="lazy" />
+              <span class="service-card__tag">Cuidado</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Corte de Unhas</h3>
+              <p>Corte técnico e lixamento seguro para prevenir dores articulares, encravamentos e arranhões acidentais.</p>
+              <button class="btn-link js-book-service" data-service="Corte de unhas">
+                Agendar serviço <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 6. Limpeza de ouvidos -->
+          <article class="service-card reveal" data-service-cat="estetica">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=700&q=80" alt="Cachorro saudável com orelhas limpas" loading="lazy" />
+              <span class="service-card__tag">Higiene</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Limpeza de Ouvidos</h3>
+              <p>Remoção cuidadosa de sujidades com solução otológica suave, ajudando na prevenção de otites e odores.</p>
+              <button class="btn-link js-book-service" data-service="Limpeza de ouvidos">
+                Agendar serviço <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 7. Desembolo de pelos -->
+          <article class="service-card reveal" data-service-cat="estetica">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1596492784531-6e6eb5ea9993?auto=format&fit=crop&w=700&q=80" alt="Cachorro de pelagem longa desembaraçada" loading="lazy" />
+              <span class="service-card__tag">Estética</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Desembolo de Pelos</h3>
+              <p>Escovação técnica com fluidos desembaraçadores para remover nós sem puxar a pele ou machucar o animal.</p>
+              <button class="btn-link js-book-service" data-service="Desembolo de pelos">
+                Agendar serviço <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 8. Consulta veterinária -->
+          <article class="service-card reveal" data-service-cat="clinica">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&w=700&q=80" alt="Consulta veterinária cuidadosa" loading="lazy" />
+              <span class="service-card__tag service-card__tag--vet">Clínica</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Consulta Veterinária</h3>
+              <p>Avaliação clínica completa, orientação nutricional, check-up preventivo e acompanhamento individualizado.</p>
+              <button class="btn-link js-book-service" data-service="Consulta veterinária">
+                Agendar serviço <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 9. Vacinação -->
+          <article class="service-card reveal" data-service-cat="clinica">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=700&q=80" alt="Atendimento de vacinação pet" loading="lazy" />
+              <span class="service-card__tag service-card__tag--vet">Clínica</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Vacinação</h3>
+              <p>Imunização com vacinas importadas (V8/V10, Antirrábica, Gripe Canina e Quádrupla/Quíntupla Felina) e controle de carteira.</p>
+              <button class="btn-link js-book-service" data-service="Vacinação">
+                Agendar serviço <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 10. Atendimento veterinário básico -->
+          <article class="service-card reveal" data-service-cat="clinica">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=700&q=80" alt="Gato recebendo cuidados veterinários" loading="lazy" />
+              <span class="service-card__tag service-card__tag--vet">Clínica</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Atendimento Veterinário Básico</h3>
+              <p>Curativos, aplicação de medicações prescritas, vermifugação assistida, testes rápidos e orientações de rotina.</p>
+              <button class="btn-link js-book-service" data-service="Atendimento veterinário básico">
+                Agendar serviço <i data-lucide="arrow-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TABELA DE PREÇOS ================= -->
+    <section class="section section--alt" id="precos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Transparência</span>
+          <h2 class="section-title">Tabela de Preços</h2>
+          <p class="section-subtitle">
+            Referência comercial clara, organizada por porte e categoria de atendimento.
+          </p>
+        </div>
+
+        <div class="pricing-wrapper reveal">
+          <!-- Categoria 1: Estética e Banho -->
+          <div class="pricing-block">
+            <div class="pricing-block__header">
+              <i data-lucide="sparkles"></i>
+              <div>
+                <h3>Estética, Banho & Higiene</h3>
+                <span>Pequeno (até 10 kg) • Médio (11 a 25 kg) • Grande (acima de 25 kg)</span>
+              </div>
+            </div>
+            <div class="table-responsive">
+              <table class="pricing-table">
+                <thead>
+                  <tr>
+                    <th>Serviço</th>
+                    <th>Pequeno porte</th>
+                    <th>Médio porte</th>
+                    <th>Grande porte</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Banho</strong> <small>Incluso corte de unhas e limpeza de ouvidos</small></td>
+                    <td>R$ 55</td>
+                    <td>R$ 75</td>
+                    <td>R$ 110</td>
+                  </tr>
+                  <tr class="is-featured">
+                    <td><strong>Banho e Tosa Completa</strong> <small>Máquina ou tesoura</small></td>
+                    <td>R$ 95</td>
+                    <td>R$ 130</td>
+                    <td>R$ 175</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tosa Higiênica</strong> <small>Avulsa ou complementar</small></td>
+                    <td>R$ 35</td>
+                    <td>R$ 45</td>
+                    <td>R$ 60</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Hidratação de Pelos</strong> <small>Linha nutritiva premium</small></td>
+                    <td>R$ 45</td>
+                    <td>R$ 65</td>
+                    <td>R$ 85</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Desembolo de Pelos</strong> <small>Conforme grau de nós</small></td>
+                    <td>R$ 40</td>
+                    <td>R$ 60</td>
+                    <td>R$ 85</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Corte de Unhas</strong> <small>Serviço avulso</small></td>
+                    <td>R$ 25</td>
+                    <td>R$ 30</td>
+                    <td>R$ 40</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Limpeza de Ouvidos</strong> <small>Serviço avulso</small></td>
+                    <td>R$ 25</td>
+                    <td>R$ 30</td>
+                    <td>R$ 35</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Categoria 2: Clínica Veterinária -->
+          <div class="pricing-block">
+            <div class="pricing-block__header">
+              <i data-lucide="stethoscope"></i>
+              <div>
+                <h3>Saúde & Clínica Veterinária</h3>
+                <span>Atendimento com hora marcada para cães e gatos</span>
+              </div>
+            </div>
+            <div class="table-responsive">
+              <table class="pricing-table pricing-table--compact">
+                <thead>
+                  <tr>
+                    <th>Procedimento</th>
+                    <th>Descrição</th>
+                    <th>Valor Referência</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Consulta Veterinária</strong></td>
+                    <td>Avaliação clínica completa e plano preventivo</td>
+                    <td><strong>R$ 150</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Vacinação Importada</strong></td>
+                    <td>V8/V10, Antirrábica, Gripe ou Vacinas Felinas (por dose)</td>
+                    <td><strong>A partir de R$ 95</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Atendimento Veterinário Básico</strong></td>
+                    <td>Curativos, aplicações medicamentosas ou check-up rápido</td>
+                    <td><strong>A partir de R$ 70</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <p class="pricing-note">
+            <i data-lucide="info"></i>
+            Valores ilustrativos praticados como referência de mercado, podendo variar conforme a região, densidade da pelagem e avaliação presencial do animal.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LOJA PET ================= -->
+    <section class="section" id="loja">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Boutique Casa Pata</span>
+          <h2 class="section-title">Loja Pet Selecionada</h2>
+          <p class="section-subtitle">
+            Curadoria de nutrição, conforto e enriquecimento ambiental para cães, gatos e aves.
+          </p>
+        </div>
+
+        <!-- Filtros das 10 Categorias -->
+        <div class="filter-bar filter-bar--wrap reveal" id="product-filters" role="tablist" aria-label="Filtrar produtos por categoria">
+          <button class="filter-btn active" data-cat="todos">Todos</button>
+          <button class="filter-btn" data-cat="racoes-caes">Rações para cães</button>
+          <button class="filter-btn" data-cat="racoes-gatos">Rações para gatos</button>
+          <button class="filter-btn" data-cat="petiscos">Petiscos</button>
+          <button class="filter-btn" data-cat="brinquedos">Brinquedos</button>
+          <button class="filter-btn" data-cat="coleiras">Coleiras e guias</button>
+          <button class="filter-btn" data-cat="caminhas">Caminhas</button>
+          <button class="filter-btn" data-cat="higiene">Produtos de higiene</button>
+          <button class="filter-btn" data-cat="areia">Areia sanitária</button>
+          <button class="filter-btn" data-cat="acessorios-passaros">Acessórios para pássaros</button>
+          <button class="filter-btn" data-cat="produtos-aves">Produtos para aves</button>
+        </div>
+
+        <!-- Grid de Produtos (renderizado e filtrado via JS para manutenção limpa) -->
+        <div class="products-grid" id="products-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= NOSSO UNIVERSO PET ================= -->
+    <section class="section section--alt" id="universo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Nosso Universo Pet</span>
+          <h2 class="section-title">Momentos de carinho, saúde e diversão</h2>
+          <p class="section-subtitle">
+            Um olhar sobre os pets que fazem parte do nosso dia a dia e o cuidado em cada detalhe.
+          </p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <figure class="gallery-item gallery-item--wide">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1000&q=80" alt="Golden Retriever sorridente após o banho" loading="lazy" />
+            <figcaption>Cães de todas as raças e portes</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?auto=format&fit=crop&w=800&q=80" alt="Gato tranquilo em ambiente acolhedor" loading="lazy" />
+            <figcaption>Espaço calmo dedicado aos felinos</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80" alt="Pássaro colorido saudável" loading="lazy" />
+            <figcaption>Cuidado e nutrição para aves</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1583512603805-3cc6b41f3edb?auto=format&fit=crop&w=800&q=80" alt="Cachorro de porte pequeno super estiloso" loading="lazy" />
+            <figcaption>Estética personalizada para cada raça</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80" alt="Pet recebendo cuidados veterinários" loading="lazy" />
+            <figcaption>Acompanhamento clínico gentil</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item--wide">
+            <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=1000&q=80" alt="Ambiente de banho e tosa limpo e seguro" loading="lazy" />
+            <figcaption>Ambiente de banho e tosa higienizado</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DEPOIMENTOS ================= -->
+    <section class="section" id="depoimentos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Depoimentos</span>
+          <h2 class="section-title">Quem confia na Casa Pata</h2>
+          <p class="section-subtitle">
+            Relatos ilustrativos de tutores sobre a experiência de cuidado com seus pets.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="testimonial-card__text">
+              “O Thor sempre ficava agitado para tomar banho em outros lugares. Na Casa Pata ele entra abanando o rabo, volta super cheiroso e consigo acompanhar tudo pelo vidro.”
+            </p>
+            <div class="testimonial-card__author">
+              <div class="avatar">CM</div>
+              <div>
+                <strong>Camila Mendes</strong>
+                <small>Tutora do Thor (Golden Retriever) • Avaliação ilustrativa</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="testimonial-card__text">
+              “A consulta veterinária da Luna foi impecável. A dra. explicou cada vacina com paciência e sem pressa, além do espaço separado para gatos que faz toda diferença.”
+            </p>
+            <div class="testimonial-card__author">
+              <div class="avatar">RF</div>
+              <div>
+                <strong>Rafael Ferreira</strong>
+                <small>Tutor da Luna (Siamês) • Avaliação ilustrativa</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="testimonial-card__text">
+              “Além da tosa na tesoura ficar perfeita na Mel, sempre encontro a ração dela e os petiscos naturais na loja. Atendimento pontual e muito organizado.”
+            </p>
+            <div class="testimonial-card__author">
+              <div class="avatar">JL</div>
+              <div>
+                <strong>Juliana Lima</strong>
+                <small>Tutora da Mel (Shih Tzu) • Avaliação ilustrativa</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+    <section class="section section--alt" id="contato">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Fale Conosco</span>
+          <h2 class="section-title">Agende um horário ou tire suas dúvidas</h2>
+          <p class="section-subtitle">
+            Nossa equipe responde rapidamente para confirmar horários de banho, consultas e disponibilidade de produtos.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Informações + Mapa -->
+          <div class="contact-info reveal">
+            <div class="info-cards">
+              <div class="info-item">
+                <span class="info-item__icon"><i data-lucide="map-pin"></i></span>
+                <div>
+                  <h4>Endereço (Demonstrativo)</h4>
+                  <p>Rua das Acácias, 482 — Jardim Botânico<br/>Rio de Janeiro - RJ, CEP 22460-000</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-item__icon"><i data-lucide="phone"></i></span>
+                <div>
+                  <h4>Telefone & WhatsApp</h4>
+                  <p>(21) 3000-4820 • WhatsApp: (21) 99000-4820</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-item__icon"><i data-lucide="clock"></i></span>
+                <div>
+                  <h4>Horário de Funcionamento</h4>
+                  <p>Segunda a Sexta: 08h às 19h<br/>Sábado: 08h às 17h • Domingo: Fechado</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-item__icon"><i data-lucide="instagram"></i></span>
+                <div>
+                  <h4>Redes Sociais</h4>
+                  <p>Instagram: <a href="#contato" class="text-link">@casapata.pet</a></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mapa Ilustrativo da Região -->
+            <div class="map-box">
+              <iframe
+                title="Mapa ilustrativo de localização"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-43.2350%2C-22.9720%2C-43.2150%2C-22.9580&layer=mapnik"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <span class="map-box__badge">
+                <i data-lucide="map-pin"></i> Localização ilustrativa
+              </span>
+            </div>
+          </div>
+
+          <!-- Formulário de Contato / Agendamento -->
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <h3>Solicitar Agendamento</h3>
+            <p class="contact-form__desc">Preencha os dados abaixo e nossa recepção entrará em contato.</p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Seu nome *</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex.: Mariana Souza" required />
+                <span class="error-msg" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="telefone">WhatsApp / Telefone *</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(21) 99999-9999" required />
+                <span class="error-msg" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pet">Nome e espécie do pet *</label>
+                <input type="text" id="pet" name="pet" placeholder="Ex.: Bob (Cachorro - Médio porte)" required />
+                <span class="error-msg" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="servico">Serviço ou assunto *</label>
+                <select id="servico" name="servico" required>
+                  <option value="">Selecione uma opção</option>
+                  <option value="Banho">Banho</option>
+                  <option value="Tosa higiênica">Tosa higiênica</option>
+                  <option value="Tosa completa">Tosa completa</option>
+                  <option value="Hidratação de pelos">Hidratação de pelos</option>
+                  <option value="Corte de unhas">Corte de unhas</option>
+                  <option value="Limpeza de ouvidos">Limpeza de ouvidos</option>
+                  <option value="Desembolo de pelos">Desembolo de pelos</option>
+                  <option value="Consulta veterinária">Consulta veterinária</option>
+                  <option value="Vacinação">Vacinação</option>
+                  <option value="Atendimento veterinário básico">Atendimento veterinário básico</option>
+                  <option value="Consulta de produto">Consulta de produto da Loja Pet</option>
+                </select>
+                <span class="error-msg" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Observações (opcional)</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte-nos sobre o temperamento do seu pet, alergias ou preferência de dia e horário..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <i data-lucide="send"></i>
+              Enviar Solicitação
+            </button>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#inicio" class="brand brand--light">
+          <span class="brand__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="40" height="40" rx="12" fill="#2A6359"/>
+              <path d="M9 19.5L20 10L31 19.5" stroke="#FAF8F5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="15.5" cy="21" r="2" fill="#D97757"/>
+              <circle cx="20" cy="18.5" r="2" fill="#D97757"/>
+              <circle cx="24.5" cy="21" r="2" fill="#D97757"/>
+              <path d="M16 26.8C16 24.7 17.8 23.2 20 23.2C22.2 23.2 24 24.7 24 26.8C24 28.1 22.8 29 21.4 29H18.6C17.2 29 16 28.1 16 26.8Z" fill="#FAF8F5"/>
+            </svg>
+          </span>
+          <span class="brand__text">
+            <strong>Casa Pata</strong>
+            <small>Estética & Clínica Pet</small>
+          </span>
+        </a>
+        <p>
+          Cuidado integrado, ambiente seguro e produtos selecionados para quem ama seu pet como família.
+        </p>
+      </div>
+
+      <div class="footer__links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#precos">Tabela de Preços</a></li>
+          <li><a href="#loja">Loja Pet</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__links">
+        <h4>Atendimento</h4>
+        <ul>
+          <li>Rua das Acácias, 482 — RJ</li>
+          <li>(21) 3000-4820</li>
+          <li>Seg–Sex: 08h às 19h</li>
+          <li>Sábado: 08h às 17h</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p class="footer__disclaimer">
+        © 2026 Casa Pata. Preços, depoimentos e dados comerciais exibidos têm caráter demonstrativo.
+      </p>
+      <p class="footer__credit">
+        Desenvolvido por
+        <a href="https://acm-intelligence.vercel.app" target="_blank" rel="noopener noreferrer">ACM Intelligence</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ================= BOTÃO FLUTUANTE WHATSAPP ================= -->
+  <a
+    href="https://wa.me/5521990004820?text=Ol%C3%A1!%20Gostaria%20de%20informações%20sobre%20os%20servi%C3%A7os%20da%20Casa%20Pata."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar pelo WhatsApp demonstrativo"
+  >
+    <i data-lucide="message-circle"></i>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- ================= MODAL DE CONSULTA DE PRODUTO ================= -->
+  <div class="modal" id="product-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__content">
+      <button class="modal__close" data-close-modal aria-label="Fechar janela">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal__grid">
+        <img id="modal-img" src="" alt="" />
+        <div class="modal__info">
+          <span class="modal__cat" id="modal-cat"></span>
+          <h3 id="modal-title"></h3>
+          <p id="modal-desc"></p>
+          <div class="modal__price" id="modal-price"></div>
+          <p class="modal__note">Preço ilustrativo. Consulte disponibilidade em estoque e opções de entrega.</p>
+          <div class="modal__actions">
+            <a id="modal-wa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+              <i data-lucide="message-circle"></i> Consultar no WhatsApp
+            </a>
+            <button class="btn btn--outline" id="modal-form-btn">
+              Enviar pelo Formulário
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= LIGHTBOX DA GALERIA ================= -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Visualização de imagem">
+    <button class="lightbox__close" id="lightbox-close" aria-label="Fechar imagem">
+      <i data-lucide="x"></i>
+    </button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <!-- JavaScript Principal -->
+  <script src="js/script.js"></script>
+</body>
+</html>
